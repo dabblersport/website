@@ -22,8 +22,12 @@ SPORT_ICON = {"football": "game", "basketball": "game", "volleyball": "game", "c
 SPORTS = ["football", "padel", "gym", "basketball", "tennis", "volleyball", "badminton", "cricket", "running", "swimming", "cycling"]
 WITH_VENUES = {"football", "padel", "gym"}
 
+# Sport emoji, as stored in the app's sports table (gym and cycling are not there: standard emoji).
+SPORT_EMOJI = {"football": "⚽", "padel": "🎾", "gym": "🏋️", "basketball": "🏀", "tennis": "🎾", "volleyball": "🏐",
+               "badminton": "🏸", "cricket": "🏏", "running": "🏃", "swimming": "🏊‍♂️", "cycling": "🚴"}
+
 def sport_icon(s, size=14):
-    return I(SPORT_ICON[s], size)
+    return f'<span class="emoji emoji--{size}" aria-hidden="true">{SPORT_EMOJI[s]}</span>'
 
 NAV = [("index.html#games", "Games", None), ("index.html#sports", "Sports", None),
        ("how-it-works.html", "How it works", "how"), ("index.html#venues", "Venues", None),
@@ -99,7 +103,7 @@ def page_head(icon, eyebrow, title, lead=None):
 </div></section>'''
 
 def line(icon, k, v):
-    return f'<div class="line">{I(icon)}<span class="k">{k}</span><span>{v}</span></div>'
+    return f'<div class="line">{I(icon) if icon else ""}<span class="k">{k}</span><span>{v}</span></div>'
 
 def step(n, icon, title, body, demo):
     return f'''<div class="card card--white card--p24 stack g6">{demo}
@@ -116,7 +120,7 @@ def field(name, label, ph, kind="input", typ="text", req=False):
 
 GAME_STEPS = f'''<div class="grid grid-3">
 {step(1, "search-normal", "Find a game", "See games and meetups near you, in a list or on a map. Filter by sport.",
-  '<div class="nest"><div class="row g2 wrap-row"><span class="chip chip--on">Padel</span><span class="chip">Tonight</span><span class="chip">Near me</span></div>' + line("ticket-2", "Padel doubles", "8:00 PM") + line("ticket-2", "Padel social", "9:30 PM") + '</div>')}
+  '<div class="nest"><div class="row g2 wrap-row"><span class="chip chip--on">Padel</span><span class="chip">Tonight</span><span class="chip">Near me</span></div>' + line(None, "🎾 Padel doubles", "8:00 PM") + line(None, "🎾 Padel social", "9:30 PM") + '</div>')}
 {step(2, "tick-circle", "Join in one tap", "See how many are in. You get a reminder before the game.",
   '<div class="nest"><div class="row between g4"><span class="t-headline">Thursday 5-a-side</span><span class="badge badge--success">9 of 10 in</span></div>' + line("notification", "Reminder", "1 hour before") + '<span class="btn btn--primary btn--full">Count me in</span></div>')}
 {step(3, "add-circle", "Organise your own", "Pick the venue, the time and how many players. Repeat it every week.",
@@ -235,7 +239,7 @@ def partners():
 </div>
 <div class="stack g4">
 <div class="card card--white card--p24 stack g5">
-<div class="row g4"><span class="tile">{I("ticket-2", 24)}</span><div class="stack g2"><span class="t-headline">Beginner padel course</span><span class="t-footnote muted">8 sessions · Tue and Thu · 7:00 PM</span></div></div>
+<div class="row g4"><span class="tile">{sport_icon("padel", 24)}</span><div class="stack g2"><span class="t-headline">Beginner padel course</span><span class="t-footnote muted">8 sessions · Tue and Thu · 7:00 PM</span></div></div>
 <div class="row g3 wrap-row"><span class="badge badge--brand">Full course or drop-in</span><span class="badge badge--success">6 of 8 spots taken</span></div>
 </div>
 <div class="card stack g3"><span class="t-caption-1 muted" style="font-weight:600">Your view</span>{line("profile-2user", "Players", "6")}{line("clipboard-tick", "Marked paid", "4 of 6")}{line("profile-add", "Waitlist", "2")}</div>

@@ -170,3 +170,5 @@ img{max-width:100%;display:block}
   .hero .search .hint{padding-left:0}
 }
 @media (max-width: 860px){ .hero{align-items:stretch} }
+.emoji{font-family:"Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif;line-height:1;display:inline-block;font-style:normal}
+.emoji--14{font-size:13px}.emoji--18{font-size:16px}.emoji--24{font-size:22px}

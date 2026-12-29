@@ -5,7 +5,8 @@
   var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
   var esc = function (s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return "&#" + c.charCodeAt(0) + ";"; }); };
   var icon = function (n, cls) { return '<svg class="icon ' + (cls || "") + '" aria-hidden="true"><use href="assets/img/icons.svg#i-' + n + '"/></svg>'; };
-  var SPORT = { football: "game", basketball: "game", volleyball: "game", cricket: "game", running: "activity", swimming: "activity", cycling: "activity", gym: "weight", padel: "ticket-2", tennis: "ticket-2", badminton: "ticket-2" };
+  var EMOJI = { football: "⚽", padel: "🎾", gym: "🏋️", basketball: "🏀", tennis: "🎾", volleyball: "🏐", badminton: "🏸", cricket: "🏏", running: "🏃", swimming: "🏊‍♂️", cycling: "🚴" };
+  var emoji = function (s) { return '<span class="emoji emoji--24" aria-hidden="true">' + (EMOJI[s] || "🏅") + "</span>"; };
   var TILE = { football: "tile--sport", basketball: "tile--active", tennis: "tile--social" };
 
   // mobile menu
@@ -42,7 +43,7 @@
   var render = {
     games: function (g) {
       return '<a class="card card--white card--p24 stack g5" href="' + esc(g.url || C.appUrl) + '">' +
-        '<div class="row g4"><span class="tile ' + (TILE[g.sport] || "") + '">' + icon(SPORT[g.sport] || "game", "icon--24") + '</span>' +
+        '<div class="row g4"><span class="tile ' + (TILE[g.sport] || "") + '">' + emoji(g.sport) + '</span>' +
         '<div class="stack g2"><span class="t-headline">' + esc(g.title) + '</span><span class="t-footnote muted">' + esc([g.venue, g.area].filter(Boolean).join(", ")) + '</span></div></div>' +
         '<div class="row g3 t-footnote soft">' + icon("calendar-1", "icon--16") + esc(g.when) + '</div>' +
         '<div class="row between"><span class="badge badge--success">' + esc(g.count) + '</span><span class="btn btn--primary btn--sm">Join</span></div></a>';
