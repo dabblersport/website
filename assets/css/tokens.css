@@ -1,0 +1,255 @@
+/* Dabbler design system tokens (copied from the DS). Do not edit by hand. */
+@font-face{font-family:"Gloock";src:url("../fonts/Gloock-Regular.ttf") format("truetype");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Glory";src:url("../fonts/Glory-Light.ttf") format("truetype");font-weight:300;font-display:swap}
+@font-face{font-family:"Glory";src:url("../fonts/Glory-Regular.ttf") format("truetype");font-weight:400;font-display:swap}
+@font-face{font-family:"Glory";src:url("../fonts/Glory-Medium.ttf") format("truetype");font-weight:500;font-display:swap}
+@font-face{font-family:"Glory";src:url("../fonts/Glory-SemiBold.ttf") format("truetype");font-weight:600;font-display:swap}
+@font-face{font-family:"Glory";src:url("../fonts/Glory-Bold.ttf") format("truetype");font-weight:700;font-display:swap}
+/* Dabbler Design System — generated from tokens.json */
+:root, [data-theme="light"] {
+  --paper: #ffffff; /* Pure white primitive. Text and icons on brand fills (`on-brand`), and the base of the ink ramp. */
+  --ink-50: #f5f5f7; /* Ink ramp step 50, shared neutral primitive. The Simple and Shade themes build their brand colours from this ramp. */
+  --ink-100: #ecebef; /* Ink ramp step 100, shared neutral primitive. The Simple and Shade themes build their brand colours from this ramp. */
+  --ink-200: #dcdae2; /* Ink ramp step 200, shared neutral primitive. The Simple and Shade themes build their brand colours from this ramp. */
+  --ink-300: #c2bfcb; /* Ink ramp step 300, shared neutral primitive. The Simple and Shade themes build their brand colours from this ramp. */
+  --ink-400: #9c98a8; /* Ink ramp step 400, shared neutral primitive. The Simple and Shade themes build their brand colours from this ramp. */
+  --ink-500: #787484; /* Ink ramp step 500, shared neutral primitive. The Simple and Shade themes build their brand colours from this ramp. */
+  --ink-600: #595663; /* Ink ramp step 600, shared neutral primitive. The Simple and Shade themes build their brand colours from this ramp. */
+  --ink-700: #3e3b47; /* Ink ramp step 700, shared neutral primitive. The Simple and Shade themes build their brand colours from this ramp. */
+  --ink-800: #28252f; /* Ink ramp step 800, shared neutral primitive. The Simple and Shade themes build their brand colours from this ramp. */
+  --ink-900: #1b1b1b; /* Ink ramp step 900, shared neutral primitive. The Simple and Shade themes build their brand colours from this ramp. */
+  --ink-950: #171123; /* Ink ramp step 950, shared neutral primitive. The Simple and Shade themes build their brand colours from this ramp. */
+  --main-p-300: #b289e4; /* Home (violet) section primary ramp, step 300. Hover and tint step in dark mode. */
+  --main-p-400: #9760db; /* Home (violet) section primary ramp, step 400. Dark-mode primary and focus ring. */
+  --main-p-600: #7328ce; /* Home (violet) section primary ramp, step 600. Light-mode primary brand fill. */
+  --main-p-700: #5a1fa1; /* Home (violet) section primary ramp, step 700. Pressed and hover step of the primary fill. */
+  --main-s-400: #bc42ac; /* Home (violet) section secondary ramp, step 400. Dark-mode secondary and focus ring. */
+  --main-s-600: #a4008f; /* Home (violet) section secondary ramp, step 600. Light-mode secondary brand fill. */
+  --main-s-700: #800070; /* Home (violet) section secondary ramp, step 700. Pressed and hover step of the secondary fill. */
+  --social-p-300: #8fb2e9; /* Social (blue) section primary ramp, step 300. Hover and tint step in dark mode. */
+  --social-p-400: #6997e1; /* Social (blue) section primary ramp, step 400. Dark-mode primary and focus ring. */
+  --social-p-600: #3473d7; /* Social (blue) section primary ramp, step 600. Light-mode primary brand fill. */
+  --social-p-700: #295aa8; /* Social (blue) section primary ramp, step 700. Pressed and hover step of the primary fill. */
+  --social-s-400: #8dbfff; /* Social (blue) section secondary ramp, step 400. Dark-mode secondary and focus ring. */
+  --social-s-600: #65a8ff; /* Social (blue) section secondary ramp, step 600. Light-mode secondary brand fill. */
+  --social-s-700: #4f83c7; /* Social (blue) section secondary ramp, step 700. Pressed and hover step of the secondary fill. */
+  --sport-p-300: #8fbc92; /* Sport (green) section primary ramp, step 300. Hover and tint step in dark mode. */
+  --sport-p-400: #69a56c; /* Sport (green) section primary ramp, step 400. Dark-mode primary and focus ring. */
+  --sport-p-600: #348638; /* Sport (green) section primary ramp, step 600. Light-mode primary brand fill. */
+  --sport-p-700: #29692c; /* Sport (green) section primary ramp, step 700. Pressed and hover step of the primary fill. */
+  --sport-s-400: #92ce91; /* Sport (green) section secondary ramp, step 400. Dark-mode secondary and focus ring. */
+  --sport-s-600: #6cbd6a; /* Sport (green) section secondary ramp, step 600. Light-mode secondary brand fill. */
+  --sport-s-700: #549353; /* Sport (green) section secondary ramp, step 700. Pressed and hover step of the secondary fill. */
+  --active-p-300: #e592be; /* Active (pink) section primary ramp, step 300. Hover and tint step in dark mode. */
+  --active-p-400: #db6ca8; /* Active (pink) section primary ramp, step 400. Dark-mode primary and focus ring. */
+  --active-p-600: #cf3989; /* Active (pink) section primary ramp, step 600. Light-mode primary brand fill. */
+  --active-p-700: #a12c6b; /* Active (pink) section primary ramp, step 700. Pressed and hover step of the primary fill. */
+  --active-s-400: #f04285; /* Active (pink) section secondary ramp, step 400. Dark-mode secondary and focus ring. */
+  --active-s-600: #eb005a; /* Active (pink) section secondary ramp, step 600. Light-mode secondary brand fill. */
+  --active-s-700: #b70046; /* Active (pink) section secondary ramp, step 700. Pressed and hover step of the secondary fill. */
+  --bright-p-300: #fad09e; /* Bright (amber) section primary ramp, step 300. Hover and tint step in dark mode. */
+  --bright-p-400: #f8c07d; /* Bright (amber) section primary ramp, step 400. Dark-mode primary and focus ring. */
+  --bright-p-600: #f6aa4f; /* Bright (amber) section primary ramp, step 600. Light-mode primary brand fill. */
+  --bright-p-700: #c0853e; /* Bright (amber) section primary ramp, step 700. Pressed and hover step of the primary fill. */
+  --bright-s-400: #956c42; /* Bright (amber) section secondary ramp, step 400. Dark-mode secondary and focus ring. */
+  --bright-s-600: #703900; /* Bright (amber) section secondary ramp, step 600. Light-mode secondary brand fill. */
+  --bright-s-700: #572c00; /* Bright (amber) section secondary ramp, step 700. Pressed and hover step of the secondary fill. */
+  --surface-page: #f5f0e6; /* App background (Figma neutral-100). Body text `ink` reads on it. */
+  --surface-card: #ffffff; /* Elevated card, sheet and tab bar fill (Figma neutral-white). */
+  --surface-sunken: #f0ebe0; /* Tonal card and list-row fill (Figma neutral-200). */
+  --surface-grey: #f5f5f5; /* Neutral inset panel (Figma neutral-50). */
+  --outline-card: #e0d9cc; /* The card border outline (Figma neutral-400). A hairline, not a text colour. */
+  --outline-strong: #c0b8a8; /* Emphasised outline (Figma neutral-500). */
+  --faint: #e8e0cf; /* Faint fill and divider (Figma neutral-300). */
+  --subtle: #b8b0a0; /* Subtle text and placeholder (Figma neutral-600). Source value: 2.2:1 on `surface-card`, under the 4.5:1 text floor; kept as the Figma file defines it. */
+  --muted: #8c8c8c; /* Muted and secondary text (Figma neutral-700) on `surface-card`. Source value: 3.4:1 there and 3.0:1 on `surface-page`, under the 4.5:1 text floor; kept as the Figma file defines it. */
+  --ink: #141414; /* Primary text (Figma neutral-900) on `surface-page`, `surface-card` and `surface-sunken`: 15.5:1 or better. */
+  --ink-soft: #404040; /* Softened ink (Figma neutral-800) for secondary headings on `surface-page` and `surface-card`. */
+  --success-100: #dcfce7; /* Success status surface (tint background). Pair with `success-700` text. */
+  --success-500: #22c55e; /* Success status base: indicators, icons and borders. Not for text. */
+  --success-700: #166534; /* Success status text on `success-100` and on neutral cards; also the fill under white text for solid controls. */
+  --warning-100: #fef3c7; /* Warning status surface (tint background). Pair with `warning-700` text. */
+  --warning-500: #f59e0b; /* Warning status base: indicators, icons and borders. Not for text. */
+  --warning-700: #92400e; /* Warning status text on `warning-100` and on neutral cards; also the fill under white text for solid controls. */
+  --error-100: #fee2e2; /* Error status surface (tint background). Pair with `error-700` text. */
+  --error-500: #ef4444; /* Error status base: indicators, icons and borders. Not for text. */
+  --error-700: #991b1b; /* Error status text on `error-100` and on neutral cards; also the fill under white text for solid controls. */
+  --info-100: #dbeafe; /* Info status surface (tint background). Pair with `info-700` text. */
+  --info-500: #3b82f6; /* Info status base: indicators, icons and borders. Not for text. */
+  --info-700: #1d4ed8; /* Info status text on `info-100` and on neutral cards; also the fill under white text for solid controls. */
+  --spotlight-500: #ff5a1f; /* Spotlight accent for promoted and featured marks. Decorative; carries no state. */
+  --sport-success: #138a66; /* Success base inside the Sport theme (replaces `success-500`). */
+  --social-info: #6366f1; /* Info base inside the Social theme (replaces `info-500`). */
+  --active-error: #e5484d; /* Error base inside the Active theme (replaces `error-500`). */
+  --bright-warning: #a8420a; /* Warning base inside the Bright theme (replaces `warning-500`). */
+  --tag-pending-surface: #fdede3; /* Workflow tag "pending": background. Use the surface and ink as a pair. */
+  --tag-pending-ink: #b4530e; /* Workflow tag "pending": label text on its surface. Use the surface and ink as a pair. */
+  --tag-progress-surface: #dbeafb; /* Workflow tag "progress": background. Use the surface and ink as a pair. */
+  --tag-progress-ink: #1d5fbf; /* Workflow tag "progress": label text on its surface. Use the surface and ink as a pair. */
+  --tag-submitted-surface: #e9e2fd; /* Workflow tag "submitted": background. Use the surface and ink as a pair. */
+  --tag-submitted-ink: #6a32d6; /* Workflow tag "submitted": label text on its surface. Use the surface and ink as a pair. */
+  --tag-review-surface: #fbe7c2; /* Workflow tag "review": background. Use the surface and ink as a pair. */
+  --tag-review-ink: #8a5a12; /* Workflow tag "review": label text on its surface. Use the surface and ink as a pair. */
+  --tag-success-surface: #d6f2de; /* Workflow tag "success": background. Use the surface and ink as a pair. */
+  --tag-success-ink: #1b7a3d; /* Workflow tag "success": label text on its surface. Use the surface and ink as a pair. */
+  --tag-failed-surface: #fbe1e1; /* Workflow tag "failed": background. Use the surface and ink as a pair. */
+  --tag-failed-ink: #c0292f; /* Workflow tag "failed": label text on its surface. Use the surface and ink as a pair. */
+  --tag-expired-surface: #ededef; /* Workflow tag "expired": background. Use the surface and ink as a pair. */
+  --tag-expired-ink: #5a5a62; /* Workflow tag "expired": label text on its surface. Use the surface and ink as a pair. */
+  --tile-amber-surface: #ffd60a; /* Decorative tile tone "amber": fill. Profile bento tiles, ticket header strip and panel frame; no state meaning. */
+  --tile-amber-ink: var(--ink); /* Decorative tile tone "amber": label and icon ink on its fill. Profile bento tiles, ticket header strip and panel frame; no state meaning. */
+  --tile-info-surface: #dceafb; /* Decorative tile tone "info": fill. Profile bento tiles, ticket header strip and panel frame; no state meaning. */
+  --tile-info-ink: var(--social-p-700); /* Decorative tile tone "info": label and icon ink on its fill. Profile bento tiles, ticket header strip and panel frame; no state meaning. */
+  --tile-accent-surface: #fbe0ec; /* Decorative tile tone "accent": fill. Profile bento tiles, ticket header strip and panel frame; no state meaning. */
+  --tile-accent-ink: var(--active-p-700); /* Decorative tile tone "accent": label and icon ink on its fill. Profile bento tiles, ticket header strip and panel frame; no state meaning. */
+  --tile-main-surface: #eaddf8; /* Decorative tile tone "main": fill. Profile bento tiles, ticket header strip and panel frame; no state meaning. */
+  --tile-main-ink: var(--main-p-700); /* Decorative tile tone "main": label and icon ink on its fill. Profile bento tiles, ticket header strip and panel frame; no state meaning. */
+  --tile-sport-surface: #ddeede; /* Decorative tile tone "sport": fill. Profile bento tiles, ticket header strip and panel frame; no state meaning. */
+  --tile-sport-ink: var(--sport-p-700); /* Decorative tile tone "sport": label and icon ink on its fill. Profile bento tiles, ticket header strip and panel frame; no state meaning. */
+  --tile-social-surface: #dce7f9; /* Decorative tile tone "social": fill. Profile bento tiles, ticket header strip and panel frame; no state meaning. */
+  --tile-social-ink: var(--social-p-700); /* Decorative tile tone "social": label and icon ink on its fill. Profile bento tiles, ticket header strip and panel frame; no state meaning. */
+  --tile-active-surface: #f9ddeb; /* Decorative tile tone "active": fill. Profile bento tiles, ticket header strip and panel frame; no state meaning. */
+  --tile-active-ink: var(--active-p-700); /* Decorative tile tone "active": label and icon ink on its fill. Profile bento tiles, ticket header strip and panel frame; no state meaning. */
+  --tile-bright-surface: #fdebd6; /* Decorative tile tone "bright": fill. Profile bento tiles, ticket header strip and panel frame; no state meaning. */
+  --tile-bright-ink: var(--bright-s-600); /* Decorative tile tone "bright": label and icon ink on its fill. Profile bento tiles, ticket header strip and panel frame; no state meaning. */
+  --elevation-0: none; /* No elevation. */
+  --elevation-1: none; /* No elevation (legacy Material level kept flat). */
+  --elevation-2: 0 9px 24px rgba(23, 17, 35, 0.14), 0 3px 6px rgba(23, 17, 35, 0.08); /* Floating Material dialogs only. */
+}
+:root {
+  --space-1: 3px; /* Base-3 spacing step: hairline gaps. */
+  --space-2: 6px; /* Stack-tight and icon gap. */
+  --space-3: 9px; /* Small inner gaps. */
+  --space-4: 12px; /* Default stack gap. */
+  --space-5: 15px; /* Compact padding. */
+  --space-6: 18px; /* Card padding. */
+  --space-7: 21px; /* Large inner gaps. */
+  --space-8: 24px; /* Screen gutter. */
+  --space-9: 30px; /* Section gap. */
+  --space-10: 36px; /* Large structural gap. */
+  --space-11: 48px; /* Largest structural step. */
+  --touch-target-min: 45px; /* Minimum tappable size; base-3, clears Apple's 44pt floor. */
+  --action-area-size: 56px; /* Bottom bar action footprint: the Action Area collapsed circle and row height. */
+  --border-hairline: 0.5px; /* Hairline rule width. */
+  --border-default: 1px; /* Default border width. */
+  --icon-sm: 18px; /* Small icon size. */
+  --icon-md: 24px; /* Native icon grid. */
+  --icon-lg: 30px; /* Large icon size. */
+  --radius-sm: 6px; /* Chips and small inputs. */
+  --radius-md: 9px; /* Buttons. */
+  --radius-lg: 12px; /* Cards and icon tiles. */
+  --radius-xl: 18px; /* Sheets, modals and cards. */
+  --radius-xxl: 24px; /* Text fields and search. */
+  --radius-pill: 999px; /* Pills and avatars. */
+  --z-base: 0; /* Normal flow. */
+  --z-sticky: 100; /* Sticky headers. */
+  --z-nav: 200; /* Navigation bars. */
+  --z-sheet: 300; /* Sheets. */
+  --z-dialog: 400; /* Dialogs. */
+  --z-menu: 500; /* Menus. */
+  --z-toast: 600; /* Toasts. */
+  --z-tooltip: 700; /* Tooltips. */
+  --font-display-en: "Gloock", Georgia, "Times New Roman", serif;
+  --font-display-ar: "Wingx", Georgia, "Times New Roman", serif;
+  --font-sans-en: "Glory", system-ui, -apple-system, sans-serif;
+  --font-sans-ar: "Meral Sans", system-ui, -apple-system, sans-serif;
+  --font-display: "Gloock", Georgia, "Times New Roman", serif;
+  --font-sans: "Glory", system-ui, -apple-system, sans-serif;
+  --font-arabic: "Meral Sans", system-ui, -apple-system, sans-serif;
+  --text-t-large-title: 400 34px/41px var(--font-display); /* Screen hero titles. Gloock in English, Wingx in Arabic; one weight, so titles never run Light. */
+  --text-t-title-1: 400 28px/34px var(--font-display); /* Page titles. */
+  --text-t-title-2: 400 22px/28px var(--font-display); /* Section titles. */
+  --text-t-title-3: 400 20px/25px var(--font-display); /* Card and sheet titles. */
+  --text-t-headline: 600 17px/22px var(--font-sans); /* Row and list headings. Glory in English, Meral Sans in Arabic. */
+  --text-t-body: 400 16px/21px var(--font-sans); /* Body copy. */
+  --text-t-callout: 500 17px/22px var(--font-sans); /* Emphasised body copy. */
+  --text-t-subheadline: 400 15px/20px var(--font-sans); /* Secondary lines under a headline. */
+  --text-t-footnote: 400 13px/18px var(--font-sans); /* Meta chips and helper text. */
+  --text-t-caption-1: 400 12px/16px var(--font-sans); /* Captions. */
+  --text-t-caption-2: 400 11px/13px var(--font-sans); /* Smallest captions. */
+  --text-t-label: 500 17px/22px var(--font-sans); /* Buttons and labels: Headline size at Medium 500. */
+}
+.t-large-title {
+  font-family: var(--font-display);
+  font-size: 34px;
+  line-height: 41px;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.t-title-1 {
+  font-family: var(--font-display);
+  font-size: 28px;
+  line-height: 34px;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.t-title-2 {
+  font-family: var(--font-display);
+  font-size: 22px;
+  line-height: 28px;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.t-title-3 {
+  font-family: var(--font-display);
+  font-size: 20px;
+  line-height: 25px;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.t-headline {
+  font-family: var(--font-sans);
+  font-size: 17px;
+  line-height: 22px;
+  font-weight: 600;
+  letter-spacing: 0;
+}
+.t-body {
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 21px;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.t-callout {
+  font-family: var(--font-sans);
+  font-size: 17px;
+  line-height: 22px;
+  font-weight: 500;
+  letter-spacing: 0;
+}
+.t-subheadline {
+  font-family: var(--font-sans);
+  font-size: 15px;
+  line-height: 20px;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.t-footnote {
+  font-family: var(--font-sans);
+  font-size: 13px;
+  line-height: 18px;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.t-caption-1 {
+  font-family: var(--font-sans);
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.t-caption-2 {
+  font-family: var(--font-sans);
+  font-size: 11px;
+  line-height: 13px;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.t-label {
+  font-family: var(--font-sans);
+  font-size: 17px;
+  line-height: 22px;
+  font-weight: 500;
+  letter-spacing: 0;
+}
