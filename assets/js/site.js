@@ -83,7 +83,11 @@
       fields.form = f.getAttribute("data-form");
       if (C.formEndpoint) {
         status.textContent = "Sending…";
-        fetch(C.formEndpoint, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(fields) })
+        var row = {};
+        ["form", "name", "email", "contact", "role", "sport", "topic", "message"].forEach(function (k) { if (fields[k]) row[k] = fields[k]; });
+        var headers = { "Content-Type": "application/json", "Prefer": "return=minimal" };
+        if (C.formKey) { headers.apikey = C.formKey; }
+        fetch(C.formEndpoint, { method: "POST", headers: headers, body: JSON.stringify(row) })
           .then(function (r) { if (!r.ok) throw 0; f.reset(); status.textContent = "Sent. We will get back to you."; })
           .catch(function () { status.textContent = "That did not send. Email us at " + C.email + "."; });
       } else {
