@@ -124,7 +124,7 @@ GAME_STEPS = f'''<div class="grid grid-3">
 </div>'''
 
 CLOSING = f'''<section class="band band--ink on-dark"><div class="wrap row between wrap-row g9">
-<h2 class="display display--l" style="color:#fff">Count <span class="nowrap">me in</span></h2>
+<h2 class="display display--l" style="color:#fff"><span class="nowrap">Count me in</span></h2>
 <div class="row g4 wrap-row">{store_buttons("primary", "neutral")}</div>
 </div></section>'''
 
@@ -140,7 +140,7 @@ def home():
 <section class="wrap hero">
 <div class="stack g8">
 <span><span class="badge badge--info">{I("location", 14)}Starting in the UAE</span></span>
-<div class="stack g5"><h1 class="display display--xl">Count <span class="nowrap">me in</span></h1><p class="t-title-2" style="max-width:520px">The community-driven social sports platform</p></div>
+<div class="stack g5"><h1 class="display display--xl"><span class="nowrap">Count me in</span></h1><p class="t-title-2" style="max-width:520px">The community-driven social sports platform</p></div>
 <form class="search" action="{APP}/explore" method="get" data-search>
 <span class="hint">{I("search-normal", 24)}<span>Pick a sport</span></span>
 <div class="row g2 wrap-row">{chips}</div>
@@ -322,7 +322,7 @@ def help_page():
 def about():
     fact = lambda icon, k, v: f'<div class="lrow" style="align-items:center"><span class="tile">{I(icon, 24)}</span><div class="stack g2"><span class="t-footnote muted">{k}</span><span class="t-headline">{v}</span></div></div>'
     # TODO(content): About copy, the manifesto lines and the founder note come from the business docs.
-    body = f'''{page_head("heart", "About Dabbler", 'Count <span class="nowrap">me in</span>', "[About copy, 2 to 3 sentences, from the business docs.]")}
+    body = f'''{page_head("heart", "About Dabbler", '<span class="nowrap">Count me in</span>', "[About copy, 2 to 3 sentences, from the business docs.]")}
 <section class="band band--brand" id="manifesto"><div class="wrap stack g8">
 <span class="t-caption-1" style="font-weight:600;opacity:.8">Manifesto</span>
 <p class="display display--l" style="color:#fff;font-size:clamp(36px,4.5vw,52px);line-height:1.1">[Manifesto lines from the business docs.]</p>
@@ -341,7 +341,7 @@ def about():
 # ---------------------------------------------------------------- download
 def download():
     store = lambda key, icon, t, b, btn, tone, href: f'<div class="card card--white card--p30 stack g6"><span class="tile">{I(icon, 24)}</span><div class="stack g2"><h2 class="t-title-3">{t}</h2><p class="soft">{b}</p></div><span><a class="btn btn--{tone}" data-store="{key}" href="{href}">{I(icon)}{btn}</a></span></div>'
-    body = f'''{page_head("mobile", "Download", 'Count <span class="nowrap">me in</span>', "On a phone, this page opens the right store for you.")}
+    body = f'''{page_head("mobile", "Download", '<span class="nowrap">Count me in</span>', "On a phone, this page opens the right store for you.")}
 <section class="band" style="border-top:0;padding-top:0"><div class="wrap grid grid-3" data-download>
 {store("ios", "apple", "iPhone", "From the App Store.", "App Store", "filled", "#")}
 {store("android", "google-play", "Android", "From Google Play.", "Google Play", "filled", "#")}

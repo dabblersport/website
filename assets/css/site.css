@@ -161,3 +161,12 @@ img{max-width:100%;display:block}
   .lrow{padding:15px}
 }
 .nowrap{white-space:nowrap}
+/* "Count me in" always stays on one line: the hero column is a size container and the title scales to it */
+.hero > .stack{container-type:inline-size;min-width:0}
+.hero .display--xl{font-size:min(112px,17cqi)}
+.display .nowrap{white-space:nowrap}
+@media (max-width: 1200px){
+  .hero .search{flex-direction:column;align-items:stretch;border-radius:16px;padding:15px}
+  .hero .search .hint{padding-left:0}
+}
+@media (max-width: 860px){ .hero{align-items:stretch} }
