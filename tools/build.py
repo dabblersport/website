@@ -9,7 +9,7 @@ import html, os, re
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 APP = "https://app.dabbler.pro"
-EMAIL = "dabbler.sport@gmail.com"
+EMAIL = "support@dabbler.pro"
 
 def I(name, size=18, cls=""):
     s = {14: " icon--14", 16: " icon--16", 18: "", 24: " icon--24", 30: " icon--30"}[size]
