@@ -64,7 +64,31 @@
   };
   var feeds = $$("[data-feed]");
   if (C.feedUrl && feeds.length) {
-    fetch(C.feedUrl, { credentials: "omit" }).then(function (r) { return r.ok ? r.json() : {}; }).then(function (data) {
+    var when = function (iso) {
+      if (!iso) return "";
+      var d = new Date(iso), tz = { timeZone: "Asia/Dubai" };
+      return d.toLocaleDateString("en-GB", Object.assign({ weekday: "short" }, tz)) + " · " +
+        d.toLocaleTimeString("en-US", Object.assign({ hour: "numeric", minute: "2-digit" }, tz));
+    };
+    var shape = function (data) {
+      (data.games || []).forEach(function (g) {
+        g.when = g.when || when(g.start_at);
+        if (g.count != null && g.capacity) g.count = g.count + " of " + g.capacity + " in";
+        else if (g.count != null) g.count = g.count + " going";
+      });
+      (data.classes || []).forEach(function (c) {
+        c.when = c.when || when(c.start_at);
+        if (c.length_min) c.length = c.length_min + " min";
+        if (c.spots_left != null) c.spots = c.spots_left + " spots left";
+        if (c.price_aed != null) c.price = +c.price_aed ? "AED " + (+c.price_aed) : "Free";
+      });
+      return data;
+    };
+    var isRpc = /\/rpc\//.test(C.feedUrl);
+    fetch(C.feedUrl, isRpc
+      ? { method: "POST", credentials: "omit", headers: { "Content-Type": "application/json", apikey: C.formKey }, body: "{}" }
+      : { credentials: "omit" }
+    ).then(function (r) { return r.ok ? r.json() : {}; }).then(shape).then(function (data) {
       feeds.forEach(function (sec) {
         var key = sec.getAttribute("data-feed"), items = (data && data[key]) || [];
         if (items.length < +(sec.getAttribute("data-min") || 1)) return;

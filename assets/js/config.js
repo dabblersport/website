@@ -5,7 +5,7 @@ window.DABBLER = {
   androidUrl: "https://play.google.com/store/apps/details?id=com.dabbler.dabblerapp",
   // Public read-only feed (no names, no photos). Empty: Games, Classes and Venues sections stay hidden.
   // Expected JSON: { games:[{title,sport,when,area,venue,count,url}], classes:[{title,kind,sport,when,area,length,spots,price,url}], venues:[{name,area,sports:[...]}] }
-  feedUrl: "",
+  feedUrl: "https://wtncuzcskpigqpmnxwws.supabase.co/rest/v1/rpc/website_public_feed",
   // Forms are saved to the Supabase table public.website_messages (insert only; nobody can read it with this key).
   // Empty: the form opens an email to the address below instead.
   formEndpoint: "https://wtncuzcskpigqpmnxwws.supabase.co/rest/v1/website_messages",
