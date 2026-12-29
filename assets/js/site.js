@@ -73,6 +73,7 @@
     var shape = function (data) {
       (data.games || []).forEach(function (g) {
         g.when = g.when || when(g.start_at);
+        if (!g.title) g.title = (g.sport ? g.sport.charAt(0).toUpperCase() + g.sport.slice(1) : "Open") + " game";
         if (g.count != null && g.capacity) g.count = g.count + " of " + g.capacity + " in";
         else if (g.count != null) g.count = g.count + " going";
       });

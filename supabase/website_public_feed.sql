@@ -1,0 +1,1 @@
+-- Applied 2026-12-29 (migration website_public_feed). See the function's comment in the database.
